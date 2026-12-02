@@ -10,7 +10,7 @@
 ## Entregables
 
 - **Documento PDF:** [Actividad2_Blanchar_Elkin.pdf](Actividad2_Blanchar_Elkin.pdf)
-- **Video en YouTube:** [Actividad 2 Gobernanza SI - Blanchar Elkin](https://www.youtube.com/watch?v=CODIGO_DEL_VIDEO)
+- **Video en YouTube:** [Actividad 2 Gobernanza SI - Blanchar Elkin](https://youtu.be/JKaMjXi1zeM)
 
 ## Resumen
 
